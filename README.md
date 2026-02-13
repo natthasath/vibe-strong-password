@@ -1,0 +1,2 @@
+# Vibe Strong Password
+Vibe Strong Password validates passwords with 11 security rules. Generate random passwords, check strength in real-time, and ensure AIOS WordPress compliance—bringing enterprise-grade security to your digital life, instantly.
